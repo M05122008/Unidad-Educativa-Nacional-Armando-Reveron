@@ -277,31 +277,93 @@
             <h2>Galería institucional</h2>
             <p>Un recorrido visual por los espacios, actividades y experiencias que forman parte de la vida diaria de la U.E.N. Armando Reverón.</p>
         </div>
-        <div class="galeria-institucional">
-            <figure class="foto-galeria foto-destacada">
-                <img src="imagenes/entrada-armando-reveron.png" alt="Letrero de la Unidad Educativa Nacional Armando Reverón en la entrada del plantel">
-                <figcaption>Identidad y entrada institucional</figcaption>
-            </figure>
-            <figure class="foto-galeria">
-                <img src="imagenes/fachada-plantel.png" alt="Fachada principal de la Unidad Educativa Nacional Armando Reverón">
-                <figcaption>Fachada del plantel</figcaption>
-            </figure>
-            <figure class="foto-galeria">
-                <img src="imagenes/aula-de-clases.png" alt="Estudiantes realizando actividades dentro de un aula de clases">
-                <figcaption>Ambientes de aprendizaje</figcaption>
-            </figure>
-            <figure class="foto-galeria">
-                <img src="imagenes/acompanamiento-estudiantil.png" alt="Acompañamiento de una docente a un estudiante durante una actividad">
-                <figcaption>Acompañamiento educativo</figcaption>
-            </figure>
-            <figure class="foto-galeria">
-                <img src="imagenes/patio-deportivo.png" alt="Patio del plantel donde se realizan actividades deportivas y recreativas">
-                <figcaption>Patio y convivencia escolar</figcaption>
-            </figure>
-            <figure class="foto-galeria">
-                <img src="imagenes/pasillo-escolar.png" alt="Pasillo del plantel con carteleras y trabajos realizados por estudiantes">
-                <figcaption>Expresiones y trabajos estudiantiles</figcaption>
-            </figure>
+        <div class="carrusel-galeria">
+            <div class="galeria-institucional">
+                <figure class="foto-galeria" id="foto-1">
+                    <img src="imagenes/entrada-armando-reveron.png" alt="Letrero de la Unidad Educativa Nacional Armando Reverón en la entrada del plantel">
+                    <nav class="controles-foto" aria-label="Cambiar foto">
+                        <a href="#foto-6" aria-label="Mostrar foto anterior">
+                            <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+                        </a>
+                        <a href="#foto-2" aria-label="Mostrar foto siguiente">
+                            <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+                        </a>
+                    </nav>
+                    <figcaption>
+                        <span>Identidad y entrada institucional</span>
+                    </figcaption>
+                </figure>
+                <figure class="foto-galeria" id="foto-2">
+                    <img src="imagenes/fachada-plantel.png" alt="Fachada principal de la Unidad Educativa Nacional Armando Reverón">
+                    <nav class="controles-foto" aria-label="Cambiar foto">
+                        <a href="#foto-1" aria-label="Mostrar foto anterior">
+                            <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+                        </a>
+                        <a href="#foto-3" aria-label="Mostrar foto siguiente">
+                            <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+                        </a>
+                    </nav>
+                    <figcaption>
+                        <span>Fachada del plantel</span>
+                    </figcaption>
+                </figure>
+                <figure class="foto-galeria" id="foto-3">
+                    <img src="imagenes/aula-de-clases.png" alt="Estudiantes realizando actividades dentro de un aula de clases">
+                    <nav class="controles-foto" aria-label="Cambiar foto">
+                        <a href="#foto-2" aria-label="Mostrar foto anterior">
+                            <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+                        </a>
+                        <a href="#foto-4" aria-label="Mostrar foto siguiente">
+                            <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+                        </a>
+                    </nav>
+                    <figcaption>
+                        <span>Ambientes de aprendizaje</span>
+                    </figcaption>
+                </figure>
+                <figure class="foto-galeria" id="foto-4">
+                    <img src="imagenes/acompanamiento-estudiantil.png" alt="Acompañamiento de una docente a un estudiante durante una actividad">
+                    <nav class="controles-foto" aria-label="Cambiar foto">
+                        <a href="#foto-3" aria-label="Mostrar foto anterior">
+                            <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+                        </a>
+                        <a href="#foto-5" aria-label="Mostrar foto siguiente">
+                            <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+                        </a>
+                    </nav>
+                    <figcaption>
+                        <span>Acompañamiento educativo</span>
+                    </figcaption>
+                </figure>
+                <figure class="foto-galeria" id="foto-5">
+                    <img src="imagenes/patio-deportivo.png" alt="Patio del plantel donde se realizan actividades deportivas y recreativas">
+                    <nav class="controles-foto" aria-label="Cambiar foto">
+                        <a href="#foto-4" aria-label="Mostrar foto anterior">
+                            <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+                        </a>
+                        <a href="#foto-6" aria-label="Mostrar foto siguiente">
+                            <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+                        </a>
+                    </nav>
+                    <figcaption>
+                        <span>Patio y convivencia escolar</span>
+                    </figcaption>
+                </figure>
+                <figure class="foto-galeria" id="foto-6">
+                    <img src="imagenes/pasillo-escolar.png" alt="Pasillo del plantel con carteleras y trabajos realizados por estudiantes">
+                    <nav class="controles-foto" aria-label="Cambiar foto">
+                        <a href="#foto-5" aria-label="Mostrar foto anterior">
+                            <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+                        </a>
+                        <a href="#foto-1" aria-label="Mostrar foto siguiente">
+                            <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+                        </a>
+                    </nav>
+                    <figcaption>
+                        <span>Expresiones y trabajos estudiantiles</span>
+                    </figcaption>
+                </figure>
+            </div>
         </div>
     </section>
 
